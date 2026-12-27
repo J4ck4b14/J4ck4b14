@@ -12,6 +12,7 @@ I'm a software developer based in Madrid, Spain, with a background in real-time 
 
 | Project | Focus |
 | --- | --- |
+| [Automation Practice](https://github.com/J4ck4b14/AutomationPractice) | Node.js test runner, TypeScript/Playwright end-to-end testing and GitHub Actions CI. |
 | [JAM TA Tools](https://github.com/J4ck4b14/jam-ta-tools) | Asset validation, pipeline automation and CI reporting for Maya, Blender, Unity and Unreal. |
 | [Pi Daily Status](https://github.com/J4ck4b14/pi-daily-status) | Python-based infrastructure monitoring and automated reporting. |
 | [Graph Calculator](https://github.com/J4ck4b14/Graph-Calculator) | C#/.NET 8 desktop tool for mathematical visualisation, simulation and HLSL. |
